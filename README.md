@@ -30,7 +30,7 @@
 * 💬 **Telegram (ЛС):** [@batted](https://t.me/batted)
 * 📢 **Telegram (Канал):** [@batted_tg](https://t.me/batted_tg)
 * 💜 **Twitch:** [twitch.tv/Battedest](https://www.twitch.tv/Battedest)
-* 🔵 **Discord:** [Присоединиться к Bakery](https://discord.gg/NCX49BW4)
+* 🔵 **Discord:** [Присоединиться](https://discord.gg/NCX49BW4)
 * 🎬 **YouTube:** [@battedest](https://www.youtube.com/@battedest)
 * 📱 **TikTok:** [@Battedest](https://www.tiktok.com/@Battedest)
 
